@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "89925272835",
+    "project_id": "vplay-5916f",
+    "storage_bucket": "vplay-5916f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:89925272835:android:2e88c64fb8752c98c31536",
+        "android_client_info": {
+          "package_name": "com.example.vplay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqEUMub4NjYoF71gKD_3cUFkhFKhP1F3Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
